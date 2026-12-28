@@ -1,0 +1,45 @@
+# QC dos dados de vendas, rodado antes de qualquer cálculo.
+# crítica: a linha vai para a quarentena e não entra nas métricas.
+# media:   a linha entra, mas aparece no relatório para uma pessoa olhar.
+- id: VEN-01
+  descricao: Data inválida ou vazia
+  gravidade: critica
+  aplica_em: venda
+  falha_quando:
+    - {campo: data_valida, op: igual, valor: nao}
+- id: VEN-02
+  descricao: Quantidade zerada, negativa ou que não é número
+  gravidade: critica
+  aplica_em: venda
+  falha_quando:
+    - {campo: quantidade_valida, op: igual, valor: nao}
+- id: VEN-03
+  descricao: Preço zerado, negativo ou que não é número
+  gravidade: critica
+  aplica_em: venda
+  falha_quando:
+    - {campo: preco_valido, op: igual, valor: nao}
+- id: VEN-04
+  descricao: Status desconhecido
+  gravidade: critica
+  aplica_em: venda
+  falha_quando:
+    - {campo: status, op: fora_de, valor: [concluido, cancelado]}
+- id: VEN-05
+  descricao: Preço mais de 3 vezes acima do normal para o produto (provável erro de vírgula)
+  gravidade: critica
+  aplica_em: venda
+  falha_quando:
+    - {campo: preco_sobre_mediana, op: maior, valor: 3}
+- id: VEN-06
+  descricao: Mesmo número de pedido com conteúdo diferente
+  gravidade: critica
+  aplica_em: venda
+  falha_quando:
+    - {campo: pedido_em_conflito, op: igual, valor: sim}
+- id: VEN-07
+  descricao: Produto em categoria diferente da habitual
+  gravidade: media
+  aplica_em: venda
+  falha_quando:
+    - {campo: categoria_habitual, op: igual, valor: nao}
