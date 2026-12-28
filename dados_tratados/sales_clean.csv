@@ -1,0 +1,574 @@
+pedido_id;data;produto;categoria;cliente_id;cidade;canal;quantidade;preco_unitario;status;receita
+PED-0111;2025-01-01;Smart Speaker Mini;Casa Inteligente;CLI-070;Salvador;loja física;1;419,89;concluido;419,89
+PED-0404;2025-01-01;Cadeira Ergo;Móveis;CLI-049;Brasília;site;1;1139,9;concluido;1139,9
+PED-0118;2025-01-02;Notebook Pulse 14;Eletrônicos;CLI-039;Fortaleza;marketplace;1;3499,9;concluido;3499,9
+PED-0326;2025-01-03;Headset Cloud;Acessórios;CLI-057;Brasília;aplicativo;1;251,91;cancelado;251,91
+PED-0504;2025-01-05;Mouse Precision;Acessórios;CLI-085;Rio de Janeiro;aplicativo;1;159,9;concluido;159,9
+PED-0134;2025-01-05;Notebook Pulse 14;Eletrônicos;CLI-088;São Paulo;loja física;3;3499,9;concluido;10499,7
+PED-0342;2025-01-06;Headset Cloud;Acessórios;CLI-029;Rio de Janeiro;loja física;1;279,9;concluido;279,9
+PED-0488;2025-01-08;Cadeira Ergo;Móveis;CLI-097;Rio de Janeiro;site;2;1139,9;cancelado;2279,8
+PED-0290;2025-01-09;Mochila Urban;Utilidades;CLI-009;São Paulo;site;1;224,91;concluido;224,91
+PED-0581;2025-01-10;Suporte para Notebook;Utilidades;CLI-094;Brasília;site;1;146,9;concluido;146,9
+PED-0175;2025-01-10;Mesa Office;Móveis;CLI-010;Belo Horizonte;loja física;2;899,9;concluido;1799,8
+PED-0440;2025-01-11;Notebook Pulse 14;Eletrônicos;CLI-014;São Paulo;aplicativo;1;3499,9;concluido;3499,9
+PED-0493;2025-01-12;Webcam Full HD;Acessórios;CLI-022;São Paulo;aplicativo;2;197,91;concluido;395,82
+PED-0430;2025-01-12;Mouse Precision;Acessórios;CLI-091;São Paulo;site;3;159,9;concluido;479,7
+PED-0062;2025-01-13;Teclado Mecânico Pro;Acessórios;CLI-061;São Paulo;loja física;1;367,39;concluido;367,39
+PED-0048;2025-01-13;Mesa Office;Móveis;CLI-119;Belo Horizonte;loja física;3;854,9;concluido;2564,7
+PED-0203;2025-01-15;Webcam Full HD;Acessórios;CLI-013;Belo Horizonte;marketplace;1;219,9;concluido;219,9
+PED-0394;2025-01-16;Headset Cloud;Acessórios;CLI-055;Belo Horizonte;site;1;293,89;concluido;293,89
+PED-0566;2025-01-16;Suporte para Notebook;Utilidades;CLI-075;Recife;marketplace;4;146,9;concluido;587,6
+PED-0418;2025-01-16;Luminária Smart;Casa Inteligente;CLI-055;Rio de Janeiro;aplicativo;1;180,41;concluido;180,41
+PED-0413;2025-01-16;Teclado Mecânico Pro;Acessórios;CLI-110;Salvador;marketplace;1;314,91;cancelado;314,91
+PED-0011;2025-01-17;Webcam Full HD;Acessórios;CLI-052;Belo Horizonte;site;1;230,9;concluido;230,9
+PED-0045;2025-01-19;Smart Speaker Mini;Casa Inteligente;CLI-075;São Paulo;loja física;1;399,9;concluido;399,9
+PED-0340;2025-01-19;Smart Speaker Mini;Casa Inteligente;CLI-047;São Paulo;site;3;399,9;concluido;1199,7
+PED-0428;2025-01-20;Luminária Smart;Casa Inteligente;CLI-030;Rio de Janeiro;site;2;170,91;concluido;341,82
+PED-0586;2025-01-20;Mochila Urban;Utilidades;CLI-069;São Paulo;site;1;237,41;concluido;237,41
+PED-0269;2025-01-20;Notebook Pulse 14;Eletrônicos;CLI-073;São Paulo;aplicativo;1;3674,9;concluido;3674,9
+PED-0046;2025-01-21;Cadeira Ergo;Móveis;CLI-027;Rio de Janeiro;site;1;1259,9;cancelado;1259,9
+PED-0250;2025-01-21;Smart Speaker Mini;Casa Inteligente;CLI-018;Belo Horizonte;loja física;2;379,9;concluido;759,8
+PED-0220;2025-01-22;Luminária Smart;Casa Inteligente;CLI-117;Brasília;loja física;1;170,91;concluido;170,91
+PED-0262;2025-01-22;Notebook Pulse 14;Eletrônicos;CLI-092;São Paulo;aplicativo;4;3499,9;concluido;13999,6
+PED-0397;2025-01-23;Mouse Precision;Acessórios;CLI-002;Rio de Janeiro;site;1;159,9;concluido;159,9
+PED-0291;2025-01-23;Webcam Full HD;Acessórios;CLI-030;Rio de Janeiro;site;1;219,9;concluido;219,9
+PED-0237;2025-01-24;Headset Cloud;Acessórios;CLI-099;Belo Horizonte;marketplace;3;279,9;cancelado;839,7
+PED-0309;2025-01-25;Suporte para Notebook;Utilidades;CLI-053;São Paulo;marketplace;1;132,91;concluido;132,91
+PED-0460;2025-01-26;Webcam Full HD;Acessórios;CLI-118;Belo Horizonte;aplicativo;1;219,9;concluido;219,9
+PED-0540;2025-01-27;Mochila Urban;Utilidades;CLI-081;Brasília;loja física;3;262,4;concluido;787,2
+PED-0202;2025-01-28;Mesa Office;Móveis;CLI-048;Rio de Janeiro;loja física;5;899,9;concluido;4499,5
+PED-0475;2025-01-30;Webcam Full HD;Acessórios;CLI-103;Recife;aplicativo;2;197,91;concluido;395,82
+PED-0257;2025-02-01;Luminária Smart;Casa Inteligente;CLI-067;Rio de Janeiro;aplicativo;5;189,9;concluido;949,5
+PED-0449;2025-02-01;Mochila Urban;Utilidades;CLI-090;São Paulo;site;2;262,4;concluido;524,8
+PED-0186;2025-02-01;Teclado Mecânico Pro;Acessórios;CLI-104;Belo Horizonte;site;2;332,4;concluido;664,8
+PED-0015;2025-02-02;Mochila Urban;Utilidades;CLI-077;Salvador;aplicativo;5;224,91;concluido;1124,55
+PED-0571;2025-02-02;Webcam Full HD;Acessórios;CLI-030;São Paulo;marketplace;2;219,9;concluido;439,8
+PED-0096;2025-02-03;Headset Cloud;Acessórios;CLI-010;São Paulo;marketplace;1;293,89;concluido;293,89
+PED-0416;2025-02-03;Mouse Precision;Acessórios;CLI-083;Salvador;marketplace;1;159,9;concluido;159,9
+PED-0346;2025-02-04;Cadeira Ergo;Móveis;CLI-104;São Paulo;site;3;1079,91;concluido;3239,73
+PED-0025;2025-02-06;Cadeira Ergo;Móveis;CLI-036;Fortaleza;marketplace;2;1259,9;concluido;2519,8
+PED-0550;2025-02-06;Smart Speaker Mini;Casa Inteligente;CLI-030;Belo Horizonte;loja física;1;399,9;concluido;399,9
+PED-0387;2025-02-07;Luminária Smart;Casa Inteligente;CLI-009;São Paulo;aplicativo;1;170,91;concluido;170,91
+PED-0183;2025-02-07;Smart Speaker Mini;Casa Inteligente;CLI-058;São Paulo;site;1;399,9;concluido;399,9
+PED-0541;2025-02-07;Cadeira Ergo;Móveis;CLI-041;Rio de Janeiro;marketplace;2;1259,9;concluido;2519,8
+PED-0409;2025-02-08;Webcam Full HD;Acessórios;CLI-018;São Paulo;marketplace;1;219,9;cancelado;219,9
+PED-0441;2025-02-08;Teclado Mecânico Pro;Acessórios;CLI-115;São Paulo;aplicativo;2;367,39;concluido;734,78
+PED-0395;2025-02-09;Suporte para Notebook;Utilidades;CLI-066;Brasília;site;1;146,9;concluido;146,9
+PED-0598;2025-02-10;Cadeira Ergo;Móveis;CLI-093;Recife;loja física;2;1259,9;concluido;2519,8
+PED-0298;2025-02-10;Suporte para Notebook;Utilidades;CLI-109;Brasília;site;2;132,91;cancelado;265,82
+PED-0156;2025-02-11;Headset Cloud;Acessórios;CLI-019;São Paulo;marketplace;1;293,89;concluido;293,89
+PED-0097;2025-02-13;Notebook Pulse 14;Eletrônicos;CLI-016;Curitiba;marketplace;3;3499,9;cancelado;10499,7
+PED-0329;2025-02-13;Mesa Office;Móveis;CLI-072;Rio de Janeiro;marketplace;2;854,9;concluido;1709,8
+PED-0344;2025-02-13;Mesa Office;Móveis;CLI-094;São Paulo;aplicativo;1;899,9;concluido;899,9
+PED-0445;2025-02-14;Mesa Office;Móveis;CLI-085;Fortaleza;marketplace;1;854,9;concluido;854,9
+PED-0273;2025-02-14;Cadeira Ergo;Móveis;CLI-013;Rio de Janeiro;marketplace;1;1139,9;concluido;1139,9
+PED-0480;2025-02-15;Suporte para Notebook;Utilidades;CLI-029;Brasília;loja física;3;139,9;concluido;419,7
+PED-0412;2025-02-16;Teclado Mecânico Pro;Acessórios;CLI-046;Recife;site;2;349,9;concluido;699,8
+PED-0369;2025-02-17;Suporte para Notebook;Utilidades;CLI-096;Belo Horizonte;aplicativo;1;139,9;concluido;139,9
+PED-0030;2025-02-17;Mouse Precision;Acessórios;CLI-109;Rio de Janeiro;marketplace;1;159,9;cancelado;159,9
+PED-0328;2025-02-17;Smart Speaker Mini;Casa Inteligente;CLI-101;Belo Horizonte;loja física;1;399,9;concluido;399,9
+PED-0061;2025-02-17;Cadeira Ergo;Móveis;CLI-097;Rio de Janeiro;aplicativo;1;1139,9;concluido;1139,9
+PED-0317;2025-02-18;Mochila Urban;Utilidades;CLI-118;São Paulo;marketplace;1;262,4;cancelado;262,4
+PED-0136;2025-02-19;Suporte para Notebook;Utilidades;CLI-083;São Paulo;aplicativo;3;125,91;cancelado;377,73
+PED-0144;2025-02-19;Headset Cloud;Acessórios;CLI-069;São Paulo;loja física;1;293,89;concluido;293,89
+PED-0147;2025-02-20;Cadeira Ergo;Móveis;CLI-048;Brasília;site;1;1139,9;cancelado;1139,9
+PED-0373;2025-02-20;Mouse Precision;Acessórios;CLI-108;Salvador;site;1;151,91;concluido;151,91
+PED-0099;2025-02-20;Mochila Urban;Utilidades;CLI-027;Rio de Janeiro;aplicativo;2;237,41;cancelado;474,82
+PED-0008;2025-02-21;Webcam Full HD;Acessórios;CLI-059;Brasília;marketplace;1;208,91;concluido;208,91
+PED-0457;2025-02-21;Mochila Urban;Utilidades;CLI-073;São Paulo;aplicativo;3;249,9;cancelado;749,7
+PED-0053;2025-02-25;Mouse Precision;Acessórios;CLI-045;Belo Horizonte;loja física;2;167,9;concluido;335,8
+PED-0523;2025-02-25;Cadeira Ergo;Móveis;CLI-006;São Paulo;loja física;1;1259,9;concluido;1259,9
+PED-0164;2025-02-25;Webcam Full HD;Acessórios;CLI-072;Brasília;site;3;230,9;concluido;692,7
+PED-0001;2025-02-27;Suporte para Notebook;Utilidades;CLI-036;Rio de Janeiro;marketplace;1;125,91;concluido;125,91
+PED-0545;2025-02-28;Mesa Office;Móveis;CLI-070;Brasília;site;4;899,9;concluido;3599,6
+PED-0176;2025-02-28;Notebook Pulse 14;Eletrônicos;CLI-042;Rio de Janeiro;loja física;3;3499,9;concluido;10499,7
+PED-0153;2025-02-28;Smart Speaker Mini;Casa Inteligente;CLI-061;Salvador;aplicativo;2;359,91;concluido;719,82
+PED-0281;2025-03-01;Luminária Smart;Casa Inteligente;CLI-092;Fortaleza;site;4;189,9;concluido;759,6
+PED-0115;2025-03-02;Luminária Smart;Casa Inteligente;CLI-020;Fortaleza;aplicativo;2;189,9;concluido;379,8
+PED-0363;2025-03-02;Luminária Smart;Casa Inteligente;CLI-031;Rio de Janeiro;aplicativo;3;199,4;concluido;598,2
+PED-0411;2025-03-03;Notebook Pulse 14;Eletrônicos;CLI-104;Brasília;site;1;3499,9;concluido;3499,9
+PED-0522;2025-03-03;Webcam Full HD;Acessórios;CLI-051;Rio de Janeiro;loja física;3;208,91;cancelado;626,73
+PED-0229;2025-03-04;Webcam Full HD;Acessórios;CLI-102;São Paulo;marketplace;3;197,91;cancelado;593,73
+PED-0556;2025-03-05;Teclado Mecânico Pro;Acessórios;CLI-074;Recife;site;1;349,9;concluido;349,9
+PED-0382;2025-03-05;Teclado Mecânico Pro;Acessórios;CLI-050;Brasília;loja física;1;332,4;concluido;332,4
+PED-0006;2025-03-05;Smart Speaker Mini;Casa Inteligente;CLI-049;São Paulo;aplicativo;3;419,89;cancelado;1259,67
+PED-0021;2025-03-06;Smart Speaker Mini;Casa Inteligente;CLI-061;Rio de Janeiro;aplicativo;2;419,89;concluido;839,78
+PED-0235;2025-03-06;Notebook Pulse 14;Eletrônicos;CLI-079;São Paulo;marketplace;2;3674,9;concluido;7349,8
+PED-0507;2025-03-09;Headset Cloud;Acessórios;CLI-008;Rio de Janeiro;site;1;293,89;concluido;293,89
+PED-0039;2025-03-09;Notebook Pulse 14;Eletrônicos;CLI-113;São Paulo;marketplace;1;3324,9;cancelado;3324,9
+PED-0138;2025-03-09;Webcam Full HD;Acessórios;CLI-113;Brasília;aplicativo;3;219,9;concluido;659,7
+PED-0065;2025-03-10;Luminária Smart;Casa Inteligente;CLI-086;Belo Horizonte;loja física;2;199,4;concluido;398,8
+PED-0524;2025-03-10;Smart Speaker Mini;Casa Inteligente;CLI-001;São Paulo;loja física;3;399,9;cancelado;1199,7
+PED-0285;2025-03-11;Teclado Mecânico Pro;Acessórios;CLI-094;Curitiba;aplicativo;5;349,9;concluido;1749,5
+PED-0117;2025-03-11;Smart Speaker Mini;Casa Inteligente;CLI-036;Curitiba;aplicativo;4;419,89;concluido;1679,56
+PED-0464;2025-03-11;Mesa Office;Móveis;CLI-068;São Paulo;marketplace;1;854,9;concluido;854,9
+PED-0355;2025-03-12;Mochila Urban;Utilidades;CLI-055;Rio de Janeiro;loja física;2;237,41;concluido;474,82
+PED-0224;2025-03-12;Mochila Urban;Utilidades;CLI-051;Belo Horizonte;aplicativo;1;224,91;concluido;224,91
+PED-0199;2025-03-12;Mochila Urban;Utilidades;CLI-007;Fortaleza;aplicativo;2;224,91;concluido;449,82
+PED-0242;2025-03-14;Webcam Full HD;Acessórios;CLI-038;Recife;loja física;1;208,91;concluido;208,91
+PED-0123;2025-03-15;Mouse Precision;Acessórios;CLI-084;São Paulo;site;1;159,9;concluido;159,9
+PED-0580;2025-03-17;Mochila Urban;Utilidades;CLI-034;Rio de Janeiro;loja física;2;262,4;concluido;524,8
+PED-0150;2025-03-17;Cadeira Ergo;Móveis;CLI-077;São Paulo;aplicativo;3;1139,9;concluido;3419,7
+PED-0255;2025-03-17;Mesa Office;Móveis;CLI-032;São Paulo;site;1;899,9;concluido;899,9
+PED-0103;2025-03-18;Suporte para Notebook;Utilidades;CLI-106;São Paulo;site;1;139,9;cancelado;139,9
+PED-0313;2025-03-18;Smart Speaker Mini;Casa Inteligente;CLI-080;Belo Horizonte;aplicativo;1;399,9;concluido;399,9
+PED-0577;2025-03-18;Webcam Full HD;Acessórios;CLI-047;São Paulo;marketplace;1;219,9;concluido;219,9
+PED-0403;2025-03-19;Webcam Full HD;Acessórios;CLI-053;São Paulo;marketplace;2;197,91;concluido;395,82
+PED-0381;2025-03-19;Suporte para Notebook;Utilidades;CLI-079;Salvador;marketplace;1;125,91;cancelado;125,91
+PED-0325;2025-03-20;Notebook Pulse 14;Eletrônicos;CLI-101;São Paulo;loja física;1;3149,91;concluido;3149,91
+PED-0390;2025-03-21;Webcam Full HD;Acessórios;CLI-051;São Paulo;aplicativo;2;208,91;concluido;417,82
+PED-0432;2025-03-22;Teclado Mecânico Pro;Acessórios;CLI-056;Fortaleza;aplicativo;1;367,39;concluido;367,39
+PED-0554;2025-03-22;Luminária Smart;Casa Inteligente;CLI-018;Recife;aplicativo;5;180,41;concluido;902,05
+PED-0049;2025-03-23;Notebook Pulse 14;Eletrônicos;CLI-014;Recife;site;3;3324,9;concluido;9974,7
+PED-0276;2025-03-23;Notebook Pulse 14;Eletrônicos;CLI-065;Brasília;site;2;3499,9;concluido;6999,8
+PED-0004;2025-03-23;Mouse Precision;Acessórios;CLI-044;Belo Horizonte;marketplace;1;159,9;concluido;159,9
+PED-0532;2025-03-24;Notebook Pulse 14;Eletrônicos;CLI-088;Belo Horizonte;marketplace;3;3499,9;cancelado;10499,7
+PED-0393;2025-03-25;Mouse Precision;Acessórios;CLI-045;Belo Horizonte;marketplace;1;159,9;concluido;159,9
+PED-0271;2025-03-25;Cadeira Ergo;Móveis;CLI-083;Belo Horizonte;marketplace;1;1199,9;concluido;1199,9
+PED-0347;2025-03-26;Suporte para Notebook;Utilidades;CLI-095;Rio de Janeiro;marketplace;2;139,9;cancelado;279,8
+PED-0490;2025-03-27;Notebook Pulse 14;Eletrônicos;CLI-006;Brasília;aplicativo;1;3674,9;concluido;3674,9
+PED-0547;2025-03-27;Headset Cloud;Acessórios;CLI-099;São Paulo;site;1;265,9;cancelado;265,9
+PED-0127;2025-03-27;Luminária Smart;Casa Inteligente;CLI-116;São Paulo;site;1;170,91;concluido;170,91
+PED-0359;2025-03-27;Luminária Smart;Casa Inteligente;CLI-004;Rio de Janeiro;aplicativo;1;180,41;concluido;180,41
+PED-0486;2025-03-28;Webcam Full HD;Acessórios;CLI-021;Fortaleza;site;1;219,9;concluido;219,9
+PED-0236;2025-03-29;Teclado Mecânico Pro;Acessórios;CLI-093;Belo Horizonte;site;3;314,91;concluido;944,73
+PED-0470;2025-03-30;Suporte para Notebook;Utilidades;CLI-002;Rio de Janeiro;aplicativo;2;139,9;concluido;279,8
+PED-0353;2025-03-30;Mochila Urban;Utilidades;CLI-091;Brasília;site;2;249,9;concluido;499,8
+PED-0100;2025-03-30;Webcam Full HD;Acessórios;CLI-021;São Paulo;loja física;1;230,9;concluido;230,9
+PED-0227;2025-03-30;Luminária Smart;Casa Inteligente;CLI-057;São Paulo;aplicativo;2;170,91;cancelado;341,82
+PED-0426;2025-03-30;Cadeira Ergo;Móveis;CLI-076;Belo Horizonte;aplicativo;4;1079,91;concluido;4319,64
+PED-0058;2025-03-31;Suporte para Notebook;Utilidades;CLI-039;Recife;site;1;132,91;concluido;132,91
+PED-0129;2025-03-31;Teclado Mecânico Pro;Acessórios;CLI-112;Recife;marketplace;1;367,39;concluido;367,39
+PED-0434;2025-04-01;Teclado Mecânico Pro;Acessórios;CLI-090;Recife;site;1;349,9;concluido;349,9
+PED-0525;2025-04-01;Smart Speaker Mini;Casa Inteligente;CLI-023;São Paulo;site;1;419,89;concluido;419,89
+PED-0467;2025-04-01;Luminária Smart;Casa Inteligente;CLI-061;Brasília;aplicativo;1;189,9;cancelado;189,9
+PED-0398;2025-04-02;Teclado Mecânico Pro;Acessórios;CLI-110;São Paulo;loja física;1;332,4;cancelado;332,4
+PED-0074;2025-04-04;Luminária Smart;Casa Inteligente;CLI-049;Belo Horizonte;marketplace;1;189,9;concluido;189,9
+PED-0308;2025-04-05;Luminária Smart;Casa Inteligente;CLI-070;São Paulo;site;3;170,91;cancelado;512,73
+PED-0448;2025-04-06;Cadeira Ergo;Móveis;CLI-034;Salvador;loja física;1;1199,9;concluido;1199,9
+PED-0225;2025-04-06;Mouse Precision;Acessórios;CLI-050;São Paulo;aplicativo;3;159,9;concluido;479,7
+PED-0492;2025-04-07;Cadeira Ergo;Móveis;CLI-117;Recife;site;1;1139,9;concluido;1139,9
+PED-0289;2025-04-07;Notebook Pulse 14;Eletrônicos;CLI-093;São Paulo;site;3;3499,9;cancelado;10499,7
+PED-0301;2025-04-08;Webcam Full HD;Acessórios;CLI-016;Fortaleza;marketplace;2;208,91;cancelado;417,82
+PED-0092;2025-04-09;Teclado Mecânico Pro;Acessórios;CLI-062;Belo Horizonte;aplicativo;5;332,4;concluido;1662,0
+PED-0453;2025-04-09;Webcam Full HD;Acessórios;CLI-055;São Paulo;loja física;1;208,91;concluido;208,91
+PED-0558;2025-04-10;Notebook Pulse 14;Eletrônicos;CLI-086;São Paulo;loja física;2;3149,91;concluido;6299,82
+PED-0565;2025-04-11;Smart Speaker Mini;Casa Inteligente;CLI-114;São Paulo;site;4;419,89;concluido;1679,56
+PED-0172;2025-04-15;Mouse Precision;Acessórios;CLI-028;São Paulo;aplicativo;1;143,91;concluido;143,91
+PED-0042;2025-04-15;Cadeira Ergo;Móveis;CLI-110;Belo Horizonte;loja física;1;1079,91;concluido;1079,91
+PED-0304;2025-04-15;Cadeira Ergo;Móveis;CLI-053;São Paulo;marketplace;2;1079,91;concluido;2159,82
+PED-0070;2025-04-16;Mouse Precision;Acessórios;CLI-050;São Paulo;loja física;1;159,9;concluido;159,9
+PED-0469;2025-04-16;Suporte para Notebook;Utilidades;CLI-053;São Paulo;site;1;132,91;concluido;132,91
+PED-0443;2025-04-16;Cadeira Ergo;Móveis;CLI-053;Belo Horizonte;aplicativo;1;1079,91;cancelado;1079,91
+PED-0591;2025-04-16;Suporte para Notebook;Utilidades;CLI-041;Curitiba;aplicativo;1;139,9;concluido;139,9
+PED-0496;2025-04-16;Teclado Mecânico Pro;Acessórios;CLI-081;São Paulo;aplicativo;1;314,91;concluido;314,91
+PED-0500;2025-04-17;Luminária Smart;Casa Inteligente;CLI-062;Belo Horizonte;marketplace;1;170,91;concluido;170,91
+PED-0319;2025-04-17;Mouse Precision;Acessórios;CLI-097;Recife;site;1;167,9;concluido;167,9
+PED-0012;2025-04-19;Cadeira Ergo;Móveis;CLI-051;Salvador;marketplace;1;1139,9;concluido;1139,9
+PED-0022;2025-04-19;Mesa Office;Móveis;CLI-097;Rio de Janeiro;aplicativo;1;899,9;cancelado;899,9
+PED-0377;2025-04-20;Mouse Precision;Acessórios;CLI-017;Rio de Janeiro;loja física;1;159,9;concluido;159,9
+PED-0263;2025-04-20;Luminária Smart;Casa Inteligente;CLI-069;Belo Horizonte;aplicativo;1;199,4;concluido;199,4
+PED-0170;2025-04-21;Notebook Pulse 14;Eletrônicos;CLI-015;Brasília;loja física;1;3674,9;concluido;3674,9
+PED-0310;2025-04-22;Mouse Precision;Acessórios;CLI-048;São Paulo;loja física;2;143,91;concluido;287,82
+PED-0078;2025-04-22;Mochila Urban;Utilidades;CLI-033;Brasília;marketplace;2;224,91;concluido;449,82
+PED-0435;2025-04-24;Mochila Urban;Utilidades;CLI-014;Fortaleza;marketplace;1;224,91;concluido;224,91
+PED-0089;2025-04-24;Notebook Pulse 14;Eletrônicos;CLI-032;Brasília;aplicativo;1;3674,9;concluido;3674,9
+PED-0400;2025-04-25;Teclado Mecânico Pro;Acessórios;CLI-006;Recife;site;4;349,9;concluido;1399,6
+PED-0093;2025-04-27;Notebook Pulse 14;Utilidades;CLI-039;São Paulo;marketplace;1;3149,91;concluido;3149,91
+PED-0024;2025-04-28;Smart Speaker Mini;Casa Inteligente;CLI-001;São Paulo;site;1;359,91;concluido;359,91
+PED-0130;2025-04-29;Teclado Mecânico Pro;Acessórios;CLI-033;Salvador;aplicativo;2;349,9;concluido;699,8
+PED-0035;2025-05-01;Suporte para Notebook;Utilidades;CLI-114;Rio de Janeiro;site;2;139,9;concluido;279,8
+PED-0451;2025-05-01;Mochila Urban;Utilidades;CLI-011;Recife;site;2;262,4;concluido;524,8
+PED-0068;2025-05-01;Notebook Pulse 14;Eletrônicos;CLI-041;São Paulo;marketplace;1;3499,9;concluido;3499,9
+PED-0133;2025-05-02;Headset Cloud;Acessórios;CLI-046;Brasília;aplicativo;1;279,9;concluido;279,9
+PED-0020;2025-05-03;Notebook Pulse 14;Eletrônicos;CLI-113;São Paulo;site;2;3149,91;concluido;6299,82
+PED-0354;2025-05-03;Headset Cloud;Acessórios;CLI-024;Brasília;marketplace;2;279,9;concluido;559,8
+PED-0569;2025-05-03;Suporte para Notebook;Utilidades;CLI-104;Rio de Janeiro;marketplace;1;132,91;concluido;132,91
+PED-0088;2025-05-04;Smart Speaker Mini;Casa Inteligente;CLI-083;Fortaleza;loja física;3;359,91;concluido;1079,73
+PED-0296;2025-05-04;Luminária Smart;Casa Inteligente;CLI-039;São Paulo;loja física;4;199,4;concluido;797,6
+PED-0579;2025-05-05;Mouse Precision;Acessórios;CLI-074;Rio de Janeiro;marketplace;2;143,91;concluido;287,82
+PED-0391;2025-05-06;Mouse Precision;Acessórios;CLI-056;São Paulo;loja física;2;143,91;concluido;287,82
+PED-0077;2025-05-07;Mouse Precision;Acessórios;CLI-003;São Paulo;marketplace;1;143,91;concluido;143,91
+PED-0187;2025-05-07;Mouse Precision;Acessórios;CLI-057;Rio de Janeiro;aplicativo;1;159,9;concluido;159,9
+PED-0028;2025-05-08;Headset Cloud;Acessórios;CLI-069;Salvador;marketplace;1;279,9;concluido;279,9
+PED-0465;2025-05-08;Mouse Precision;Acessórios;CLI-007;Brasília;marketplace;1;159,9;concluido;159,9
+PED-0029;2025-05-08;Luminária Smart;Casa Inteligente;CLI-010;Salvador;site;1;199,4;concluido;199,4
+PED-0437;2025-05-08;Webcam Full HD;Acessórios;CLI-045;Belo Horizonte;site;2;197,91;concluido;395,82
+PED-0106;2025-05-09;Mochila Urban;Utilidades;CLI-030;São Paulo;aplicativo;2;237,41;concluido;474,82
+PED-0091;2025-05-09;Notebook Pulse 14;Eletrônicos;CLI-093;Rio de Janeiro;aplicativo;1;3674,9;concluido;3674,9
+PED-0594;2025-05-10;Luminária Smart;Casa Inteligente;CLI-074;Brasília;loja física;2;170,91;cancelado;341,82
+PED-0160;2025-05-11;Suporte para Notebook;Utilidades;CLI-020;Fortaleza;site;1;125,91;concluido;125,91
+PED-0205;2025-05-12;Mouse Precision;Acessórios;CLI-020;Curitiba;site;3;151,91;concluido;455,73
+PED-0590;2025-05-12;Mesa Office;Móveis;CLI-091;São Paulo;site;2;899,9;concluido;1799,8
+PED-0454;2025-05-13;Mochila Urban;Utilidades;CLI-094;São Paulo;site;1;249,9;concluido;249,9
+PED-0303;2025-05-14;Notebook Pulse 14;Eletrônicos;CLI-113;Fortaleza;loja física;1;3499,9;concluido;3499,9
+PED-0275;2025-05-14;Mouse Precision;Acessórios;CLI-089;Rio de Janeiro;site;2;159,9;concluido;319,8
+PED-0481;2025-05-14;Cadeira Ergo;Móveis;CLI-060;São Paulo;loja física;1;1259,9;concluido;1259,9
+PED-0274;2025-05-14;Mouse Precision;Acessórios;CLI-058;Belo Horizonte;aplicativo;1;167,9;concluido;167,9
+PED-0044;2025-05-15;Suporte para Notebook;Utilidades;CLI-057;Curitiba;site;1;132,91;concluido;132,91
+PED-0458;2025-05-16;Mesa Office;Móveis;CLI-063;Fortaleza;site;1;899,9;concluido;899,9
+PED-0037;2025-05-16;Webcam Full HD;Acessórios;CLI-086;Brasília;loja física;1;197,91;concluido;197,91
+PED-0041;2025-05-16;Teclado Mecânico Pro;Acessórios;CLI-014;São Paulo;aplicativo;1;332,4;concluido;332,4
+PED-0009;2025-05-17;Suporte para Notebook;Utilidades;CLI-088;São Paulo;marketplace;2;132,91;concluido;265,82
+PED-0299;2025-05-18;Mouse Precision;Acessórios;CLI-078;São Paulo;site;1;167,9;concluido;167,9
+PED-0462;2025-05-18;Cadeira Ergo;Móveis;CLI-078;São Paulo;marketplace;1;1199,9;concluido;1199,9
+PED-0505;2025-05-18;Mochila Urban;Utilidades;CLI-012;Brasília;aplicativo;1;249,9;concluido;249,9
+PED-0330;2025-05-18;Teclado Mecânico Pro;Acessórios;CLI-064;São Paulo;site;1;349,9;concluido;349,9
+PED-0318;2025-05-19;Luminária Smart;Casa Inteligente;CLI-010;Belo Horizonte;site;1;189,9;concluido;189,9
+PED-0471;2025-05-21;Suporte para Notebook;Utilidades;CLI-049;Brasília;loja física;1;139,9;concluido;139,9
+PED-0375;2025-05-21;Teclado Mecânico Pro;Acessórios;CLI-047;Belo Horizonte;site;1;332,4;concluido;332,4
+PED-0367;2025-05-22;Mouse Precision;Acessórios;CLI-017;São Paulo;marketplace;1;159,9;concluido;159,9
+PED-0067;2025-05-22;Suporte para Notebook;Utilidades;CLI-067;Fortaleza;marketplace;1;125,91;concluido;125,91
+PED-0383;2025-05-22;Webcam Full HD;Acessórios;CLI-032;Brasília;site;3;219,9;concluido;659,7
+PED-0146;2025-05-24;Mesa Office;Móveis;CLI-048;Rio de Janeiro;loja física;1;854,9;concluido;854,9
+PED-0248;2025-05-24;Smart Speaker Mini;Casa Inteligente;CLI-080;São Paulo;marketplace;5;399,9;concluido;1999,5
+PED-0461;2025-05-24;Notebook Pulse 14;Eletrônicos;CLI-110;São Paulo;marketplace;1;3499,9;concluido;3499,9
+PED-0419;2025-05-24;Notebook Pulse 14;Eletrônicos;CLI-020;São Paulo;marketplace;2;3499,9;concluido;6999,8
+PED-0468;2025-05-26;Headset Cloud;Acessórios;CLI-007;Rio de Janeiro;marketplace;3;265,9;concluido;797,7
+PED-0267;2025-05-27;Cadeira Ergo;Móveis;CLI-117;São Paulo;marketplace;2;1079,91;concluido;2159,82
+PED-0032;2025-05-27;Luminária Smart;Casa Inteligente;CLI-094;Fortaleza;marketplace;1;180,41;concluido;180,41
+PED-0163;2025-05-28;Mouse Precision;Acessórios;CLI-046;São Paulo;marketplace;1;159,9;concluido;159,9
+PED-0261;2025-05-28;Notebook Pulse 14;Eletrônicos;CLI-087;Recife;loja física;3;3324,9;concluido;9974,7
+PED-0360;2025-05-28;Smart Speaker Mini;Casa Inteligente;CLI-059;Fortaleza;site;2;399,9;concluido;799,8
+PED-0113;2025-05-28;Teclado Mecânico Pro;Acessórios;CLI-090;Fortaleza;site;1;367,39;concluido;367,39
+PED-0503;2025-05-29;Mouse Precision;Acessórios;CLI-087;Belo Horizonte;loja física;2;143,91;concluido;287,82
+PED-0568;2025-05-29;Mochila Urban;Utilidades;CLI-065;São Paulo;loja física;1;224,91;concluido;224,91
+PED-0094;2025-05-30;Smart Speaker Mini;Casa Inteligente;CLI-017;Fortaleza;site;4;419,89;concluido;1679,56
+PED-0408;2025-05-30;Webcam Full HD;Acessórios;CLI-041;Recife;aplicativo;1;219,9;concluido;219,9
+PED-0335;2025-05-30;Cadeira Ergo;Móveis;CLI-082;Fortaleza;marketplace;1;1199,9;concluido;1199,9
+PED-0101;2025-05-30;Luminária Smart;Casa Inteligente;CLI-037;Brasília;loja física;1;180,41;concluido;180,41
+PED-0479;2025-05-31;Teclado Mecânico Pro;Acessórios;CLI-017;Belo Horizonte;marketplace;4;349,9;concluido;1399,6
+PED-0219;2025-06-01;Suporte para Notebook;Utilidades;CLI-078;Curitiba;marketplace;2;139,9;concluido;279,8
+PED-0194;2025-06-01;Headset Cloud;Acessórios;CLI-013;São Paulo;aplicativo;4;293,89;concluido;1175,56
+PED-0139;2025-06-01;Luminária Smart;Casa Inteligente;CLI-044;São Paulo;loja física;5;180,41;concluido;902,05
+PED-0018;2025-06-02;Suporte para Notebook;Utilidades;CLI-065;Rio de Janeiro;marketplace;1;132,91;concluido;132,91
+PED-0483;2025-06-02;Smart Speaker Mini;Casa Inteligente;CLI-112;São Paulo;marketplace;5;399,9;concluido;1999,5
+PED-0334;2025-06-03;Teclado Mecânico Pro;Acessórios;CLI-089;Rio de Janeiro;loja física;1;349,9;concluido;349,9
+PED-0331;2025-06-03;Mesa Office;Móveis;CLI-010;Brasília;aplicativo;4;899,9;concluido;3599,6
+PED-0244;2025-06-07;Luminária Smart;Casa Inteligente;CLI-012;Recife;loja física;5;180,41;concluido;902,05
+PED-0190;2025-06-08;Cadeira Ergo;Móveis;CLI-090;Recife;marketplace;2;1079,91;cancelado;2159,82
+PED-0079;2025-06-09;Teclado Mecânico Pro;Acessórios;CLI-004;Brasília;loja física;1;332,4;concluido;332,4
+PED-0379;2025-06-10;Headset Cloud;Acessórios;CLI-039;São Paulo;loja física;3;265,9;concluido;797,7
+PED-0056;2025-06-10;Mochila Urban;Utilidades;CLI-016;Brasília;aplicativo;2;249,9;concluido;499,8
+PED-0410;2025-06-10;Luminária Smart;Casa Inteligente;CLI-069;Brasília;marketplace;1;189,9;concluido;189,9
+PED-0125;2025-06-12;Mesa Office;Móveis;CLI-114;Fortaleza;site;2;854,9;concluido;1709,8
+PED-0399;2025-06-13;Mesa Office;Móveis;CLI-010;Brasília;site;2;809,91;concluido;1619,82
+PED-0295;2025-06-13;Smart Speaker Mini;Casa Inteligente;CLI-053;São Paulo;aplicativo;1;419,89;concluido;419,89
+PED-0455;2025-06-16;Smart Speaker Mini;Casa Inteligente;CLI-067;Salvador;site;3;419,89;concluido;1259,67
+PED-0401;2025-06-17;Notebook Pulse 14;Eletrônicos;CLI-059;São Paulo;aplicativo;1;3674,9;concluido;3674,9
+PED-0109;2025-06-18;Teclado Mecânico Pro;Acessórios;CLI-064;Brasília;loja física;3;367,39;concluido;1102,17
+PED-0051;2025-06-18;Mesa Office;Móveis;CLI-009;Belo Horizonte;aplicativo;2;899,9;concluido;1799,8
+PED-0539;2025-06-19;Mouse Precision;Acessórios;CLI-120;São Paulo;site;1;159,9;concluido;159,9
+PED-0514;2025-06-19;Webcam Full HD;Acessórios;CLI-007;Rio de Janeiro;loja física;1;208,91;cancelado;208,91
+PED-0253;2025-06-19;Cadeira Ergo;Móveis;CLI-054;Brasília;site;2;1199,9;concluido;2399,8
+PED-0543;2025-06-19;Suporte para Notebook;Utilidades;CLI-038;Rio de Janeiro;loja física;5;125,91;concluido;629,55
+PED-0119;2025-06-20;Cadeira Ergo;Móveis;CLI-070;Recife;loja física;4;1139,9;concluido;4559,6
+PED-0178;2025-06-23;Notebook Pulse 14;Eletrônicos;CLI-100;Rio de Janeiro;site;2;3149,91;concluido;6299,82
+PED-0249;2025-06-23;Cadeira Ergo;Móveis;CLI-047;São Paulo;marketplace;2;1199,9;concluido;2399,8
+PED-0166;2025-06-23;Notebook Pulse 14;Eletrônicos;CLI-024;São Paulo;loja física;1;3149,91;concluido;3149,91
+PED-0159;2025-06-23;Mesa Office;Móveis;CLI-052;Curitiba;site;1;899,9;concluido;899,9
+PED-0193;2025-06-24;Webcam Full HD;Acessórios;CLI-063;Rio de Janeiro;marketplace;5;208,91;cancelado;1044,55
+PED-0240;2025-06-24;Webcam Full HD;Acessórios;CLI-041;Belo Horizonte;aplicativo;5;208,91;concluido;1044,55
+PED-0520;2025-06-24;Mouse Precision;Acessórios;CLI-082;Brasília;aplicativo;2;143,91;concluido;287,82
+PED-0529;2025-06-26;Suporte para Notebook;Utilidades;CLI-017;Rio de Janeiro;aplicativo;2;139,9;cancelado;279,8
+PED-0436;2025-06-27;Webcam Full HD;Acessórios;CLI-022;São Paulo;aplicativo;1;219,9;cancelado;219,9
+PED-0208;2025-06-30;Mochila Urban;Utilidades;CLI-054;Rio de Janeiro;site;2;249,9;concluido;499,8
+PED-0245;2025-06-30;Mochila Urban;Utilidades;CLI-037;Fortaleza;loja física;1;224,91;concluido;224,91
+PED-0433;2025-07-02;Mochila Urban;Utilidades;CLI-076;Rio de Janeiro;loja física;1;249,9;concluido;249,9
+PED-0215;2025-07-02;Notebook Pulse 14;Eletrônicos;CLI-007;Belo Horizonte;aplicativo;1;3499,9;concluido;3499,9
+PED-0424;2025-07-03;Smart Speaker Mini;Casa Inteligente;CLI-030;Rio de Janeiro;site;1;379,9;concluido;379,9
+PED-0128;2025-07-03;Notebook Pulse 14;Eletrônicos;CLI-019;Rio de Janeiro;loja física;2;3324,9;concluido;6649,8
+PED-0563;2025-07-04;Notebook Pulse 14;Utilidades;CLI-094;Belo Horizonte;loja física;1;3499,9;concluido;3499,9
+PED-0137;2025-07-06;Mochila Urban;Utilidades;CLI-012;Brasília;aplicativo;2;237,41;concluido;474,82
+PED-0336;2025-07-06;Mesa Office;Móveis;CLI-073;Rio de Janeiro;marketplace;2;944,89;concluido;1889,78
+PED-0518;2025-07-06;Cadeira Ergo;Móveis;CLI-105;Rio de Janeiro;loja física;1;1259,9;concluido;1259,9
+PED-0196;2025-07-06;Mesa Office;Móveis;CLI-031;Salvador;aplicativo;3;899,9;concluido;2699,7
+PED-0361;2025-07-07;Smart Speaker Mini;Casa Inteligente;CLI-097;São Paulo;loja física;2;399,9;concluido;799,8
+PED-0351;2025-07-07;Teclado Mecânico Pro;Acessórios;CLI-059;São Paulo;aplicativo;2;349,9;concluido;699,8
+PED-0217;2025-07-08;Luminária Smart;Casa Inteligente;CLI-067;Belo Horizonte;site;2;170,91;cancelado;341,82
+PED-0396;2025-07-08;Teclado Mecânico Pro;Acessórios;CLI-099;São Paulo;site;1;367,39;concluido;367,39
+PED-0431;2025-07-11;Headset Cloud;Acessórios;CLI-085;Recife;site;1;279,9;concluido;279,9
+PED-0314;2025-07-11;Headset Cloud;Acessórios;CLI-059;Rio de Janeiro;marketplace;1;251,91;cancelado;251,91
+PED-0439;2025-07-12;Smart Speaker Mini;Casa Inteligente;CLI-062;Rio de Janeiro;marketplace;1;359,91;concluido;359,91
+PED-0258;2025-07-12;Smart Speaker Mini;Casa Inteligente;CLI-023;Salvador;aplicativo;2;399,9;concluido;799,8
+PED-0574;2025-07-12;Teclado Mecânico Pro;Acessórios;CLI-047;São Paulo;aplicativo;1;332,4;concluido;332,4
+PED-0538;2025-07-13;Headset Cloud;Acessórios;CLI-036;Belo Horizonte;marketplace;1;279,9;concluido;279,9
+PED-0286;2025-07-13;Luminária Smart;Casa Inteligente;CLI-088;São Paulo;aplicativo;1;199,4;concluido;199,4
+PED-0339;2025-07-13;Mesa Office;Móveis;CLI-077;Fortaleza;loja física;2;899,9;concluido;1799,8
+PED-0584;2025-07-13;Webcam Full HD;Acessórios;CLI-014;São Paulo;marketplace;2;230,9;concluido;461,8
+PED-0324;2025-07-14;Suporte para Notebook;Utilidades;CLI-080;Brasília;marketplace;2;125,91;concluido;251,82
+PED-0306;2025-07-14;Webcam Full HD;Acessórios;CLI-032;Fortaleza;aplicativo;1;219,9;concluido;219,9
+PED-0054;2025-07-17;Headset Cloud;Acessórios;CLI-025;Belo Horizonte;site;2;251,91;cancelado;503,82
+PED-0121;2025-07-17;Mesa Office;Móveis;CLI-102;São Paulo;loja física;5;854,9;cancelado;4274,5
+PED-0385;2025-07-17;Luminária Smart;Casa Inteligente;CLI-064;São Paulo;site;5;189,9;concluido;949,5
+PED-0210;2025-07-18;Suporte para Notebook;Utilidades;CLI-033;São Paulo;aplicativo;3;139,9;cancelado;419,7
+PED-0386;2025-07-18;Teclado Mecânico Pro;Acessórios;CLI-073;Curitiba;aplicativo;2;332,4;concluido;664,8
+PED-0071;2025-07-19;Notebook Pulse 14;Utilidades;CLI-107;Curitiba;marketplace;1;3499,9;concluido;3499,9
+PED-0444;2025-07-21;Mouse Precision;Acessórios;CLI-108;Fortaleza;marketplace;1;143,91;concluido;143,91
+PED-0376;2025-07-22;Mouse Precision;Acessórios;CLI-093;Rio de Janeiro;loja física;2;143,91;concluido;287,82
+PED-0283;2025-07-22;Mouse Precision;Acessórios;CLI-001;Rio de Janeiro;site;1;159,9;concluido;159,9
+PED-0216;2025-07-24;Mesa Office;Móveis;CLI-115;Recife;aplicativo;5;899,9;concluido;4499,5
+PED-0031;2025-07-25;Webcam Full HD;Acessórios;CLI-022;Recife;site;5;219,9;cancelado;1099,5
+PED-0575;2025-07-27;Smart Speaker Mini;Casa Inteligente;CLI-112;Brasília;loja física;3;419,89;concluido;1259,67
+PED-0188;2025-07-29;Mesa Office;Móveis;CLI-087;São Paulo;aplicativo;1;809,91;concluido;809,91
+PED-0406;2025-07-31;Smart Speaker Mini;Casa Inteligente;CLI-048;Salvador;site;2;419,89;concluido;839,78
+PED-0593;2025-07-31;Webcam Full HD;Acessórios;CLI-072;Fortaleza;marketplace;1;230,9;concluido;230,9
+PED-0557;2025-07-31;Webcam Full HD;Acessórios;CLI-109;São Paulo;marketplace;1;230,9;cancelado;230,9
+PED-0278;2025-08-01;Cadeira Ergo;Móveis;CLI-117;Fortaleza;marketplace;3;1259,9;concluido;3779,7
+PED-0542;2025-08-01;Teclado Mecânico Pro;Acessórios;CLI-052;São Paulo;aplicativo;1;332,4;concluido;332,4
+PED-0297;2025-08-02;Mesa Office;Móveis;CLI-018;Recife;marketplace;1;899,9;concluido;899,9
+PED-0256;2025-08-03;Cadeira Ergo;Móveis;CLI-089;Rio de Janeiro;loja física;2;1259,9;concluido;2519,8
+PED-0585;2025-08-03;Suporte para Notebook;Utilidades;CLI-078;São Paulo;marketplace;1;146,9;concluido;146,9
+PED-0378;2025-08-05;Headset Cloud;Acessórios;CLI-062;São Paulo;marketplace;1;251,91;concluido;251,91
+PED-0027;2025-08-05;Cadeira Ergo;Móveis;CLI-111;São Paulo;site;1;1199,9;concluido;1199,9
+PED-0548;2025-08-06;Suporte para Notebook;Utilidades;CLI-027;Curitiba;site;2;132,91;concluido;265,82
+PED-0090;2025-08-06;Cadeira Ergo;Móveis;CLI-071;Belo Horizonte;aplicativo;2;1199,9;cancelado;2399,8
+PED-0132;2025-08-06;Suporte para Notebook;Utilidades;CLI-059;Brasília;marketplace;5;139,9;concluido;699,5
+PED-0064;2025-08-06;Headset Cloud;Acessórios;CLI-103;Salvador;site;2;251,91;concluido;503,82
+PED-0348;2025-08-07;Smart Speaker Mini;Casa Inteligente;CLI-030;Recife;marketplace;1;399,9;cancelado;399,9
+PED-0562;2025-08-08;Cadeira Ergo;Móveis;CLI-041;Rio de Janeiro;marketplace;2;1199,9;concluido;2399,8
+PED-0364;2025-08-08;Suporte para Notebook;Utilidades;CLI-018;Rio de Janeiro;marketplace;3;146,9;concluido;440,7
+PED-0588;2025-08-08;Smart Speaker Mini;Casa Inteligente;CLI-103;Fortaleza;loja física;1;419,89;concluido;419,89
+PED-0487;2025-08-08;Suporte para Notebook;Utilidades;CLI-062;Recife;site;1;132,91;concluido;132,91
+PED-0165;2025-08-08;Webcam Full HD;Acessórios;CLI-099;São Paulo;aplicativo;1;219,9;concluido;219,9
+PED-0327;2025-08-09;Teclado Mecânico Pro;Acessórios;CLI-072;Curitiba;site;1;349,9;concluido;349,9
+PED-0246;2025-08-09;Headset Cloud;Acessórios;CLI-034;Brasília;loja física;1;279,9;concluido;279,9
+PED-0161;2025-08-10;Headset Cloud;Acessórios;CLI-095;Brasília;marketplace;2;293,89;concluido;587,78
+PED-0511;2025-08-10;Headset Cloud;Acessórios;CLI-032;Fortaleza;aplicativo;2;279,9;concluido;559,8
+PED-0201;2025-08-12;Teclado Mecânico Pro;Acessórios;CLI-117;Rio de Janeiro;loja física;4;314,91;concluido;1259,64
+PED-0177;2025-08-12;Headset Cloud;Acessórios;CLI-032;Curitiba;loja física;2;279,9;concluido;559,8
+PED-0222;2025-08-13;Suporte para Notebook;Utilidades;CLI-009;Rio de Janeiro;aplicativo;1;146,9;concluido;146,9
+PED-0438;2025-08-13;Mesa Office;Móveis;CLI-022;Curitiba;loja física;4;899,9;concluido;3599,6
+PED-0182;2025-08-14;Teclado Mecânico Pro;Acessórios;CLI-057;Brasília;aplicativo;2;349,9;concluido;699,8
+PED-0536;2025-08-15;Mochila Urban;Utilidades;CLI-117;Brasília;marketplace;3;237,41;concluido;712,23
+PED-0098;2025-08-15;Luminária Smart;Casa Inteligente;CLI-076;Curitiba;aplicativo;2;170,91;concluido;341,82
+PED-0595;2025-08-17;Webcam Full HD;Acessórios;CLI-021;São Paulo;marketplace;2;219,9;concluido;439,8
+PED-0537;2025-08-18;Notebook Pulse 14;Eletrônicos;CLI-088;São Paulo;marketplace;5;3674,9;concluido;18374,5
+PED-0561;2025-08-19;Luminária Smart;Casa Inteligente;CLI-085;Brasília;marketplace;2;189,9;concluido;379,8
+PED-0085;2025-08-19;Notebook Pulse 14;Eletrônicos;CLI-060;Recife;aplicativo;1;3499,9;concluido;3499,9
+PED-0185;2025-08-19;Mouse Precision;Acessórios;CLI-074;Rio de Janeiro;aplicativo;2;167,9;cancelado;335,8
+PED-0527;2025-08-20;Notebook Pulse 14;Eletrônicos;CLI-018;Curitiba;aplicativo;3;3674,9;concluido;11024,7
+PED-0239;2025-08-21;Notebook Pulse 14;Eletrônicos;CLI-008;Rio de Janeiro;loja física;1;3499,9;concluido;3499,9
+PED-0017;2025-08-21;Teclado Mecânico Pro;Acessórios;CLI-093;Belo Horizonte;marketplace;2;314,91;concluido;629,82
+PED-0148;2025-08-21;Headset Cloud;Acessórios;CLI-028;São Paulo;site;3;265,9;concluido;797,7
+PED-0282;2025-08-21;Mouse Precision;Acessórios;CLI-054;Salvador;site;2;159,9;concluido;319,8
+PED-0374;2025-08-22;Luminária Smart;Casa Inteligente;CLI-055;Rio de Janeiro;marketplace;4;189,9;concluido;759,6
+PED-0506;2025-08-22;Mesa Office;Móveis;CLI-050;Fortaleza;loja física;2;854,9;concluido;1709,8
+PED-0038;2025-08-23;Mouse Precision;Acessórios;CLI-073;São Paulo;site;2;167,9;concluido;335,8
+PED-0213;2025-08-23;Headset Cloud;Acessórios;CLI-026;São Paulo;marketplace;4;279,9;concluido;1119,6
+PED-0515;2025-08-24;Headset Cloud;Acessórios;CLI-074;Salvador;site;3;279,9;concluido;839,7
+PED-0050;2025-08-24;Webcam Full HD;Acessórios;CLI-106;Rio de Janeiro;marketplace;1;208,91;concluido;208,91
+PED-0083;2025-08-24;Suporte para Notebook;Utilidades;CLI-056;Rio de Janeiro;aplicativo;2;146,9;concluido;293,8
+PED-0549;2025-08-24;Mouse Precision;Acessórios;CLI-005;São Paulo;site;1;159,9;concluido;159,9
+PED-0337;2025-08-25;Mouse Precision;Acessórios;CLI-027;Salvador;aplicativo;3;143,91;cancelado;431,73
+PED-0010;2025-08-25;Teclado Mecânico Pro;Acessórios;CLI-119;Rio de Janeiro;aplicativo;3;314,91;concluido;944,73
+PED-0198;2025-08-25;Luminária Smart;Casa Inteligente;CLI-100;Recife;loja física;5;180,41;concluido;902,05
+PED-0084;2025-08-27;Luminária Smart;Casa Inteligente;CLI-094;Belo Horizonte;aplicativo;3;170,91;concluido;512,73
+PED-0572;2025-08-29;Mesa Office;Móveis;CLI-113;São Paulo;site;5;899,9;cancelado;4499,5
+PED-0513;2025-08-29;Smart Speaker Mini;Casa Inteligente;CLI-112;Rio de Janeiro;site;3;399,9;concluido;1199,7
+PED-0095;2025-08-29;Notebook Pulse 14;Eletrônicos;CLI-044;Rio de Janeiro;site;1;3499,9;concluido;3499,9
+PED-0265;2025-08-30;Cadeira Ergo;Móveis;CLI-099;São Paulo;site;5;1139,9;concluido;5699,5
+PED-0060;2025-08-31;Smart Speaker Mini;Casa Inteligente;CLI-102;Rio de Janeiro;site;1;419,89;concluido;419,89
+PED-0026;2025-08-31;Mochila Urban;Utilidades;CLI-061;Curitiba;marketplace;1;249,9;concluido;249,9
+PED-0530;2025-09-03;Smart Speaker Mini;Casa Inteligente;CLI-086;Curitiba;aplicativo;4;399,9;concluido;1599,6
+PED-0155;2025-09-03;Mouse Precision;Acessórios;CLI-055;São Paulo;loja física;2;159,9;concluido;319,8
+PED-0578;2025-09-04;Headset Cloud;Acessórios;CLI-062;Rio de Janeiro;marketplace;2;279,9;concluido;559,8
+PED-0582;2025-09-04;Luminária Smart;Casa Inteligente;CLI-107;Curitiba;marketplace;3;180,41;concluido;541,23
+PED-0116;2025-09-05;Mesa Office;Móveis;CLI-032;Salvador;marketplace;1;944,89;cancelado;944,89
+PED-0259;2025-09-05;Mochila Urban;Utilidades;CLI-032;Belo Horizonte;aplicativo;1;249,9;concluido;249,9
+PED-0072;2025-09-06;Mesa Office;Móveis;CLI-044;Recife;marketplace;3;854,9;concluido;2564,7
+PED-0509;2025-09-07;Luminária Smart;Casa Inteligente;CLI-053;Salvador;site;1;189,9;concluido;189,9
+PED-0086;2025-09-07;Teclado Mecânico Pro;Acessórios;CLI-103;Belo Horizonte;aplicativo;1;367,39;concluido;367,39
+PED-0564;2025-09-07;Notebook Pulse 14;Eletrônicos;CLI-023;São Paulo;aplicativo;3;3324,9;concluido;9974,7
+PED-0485;2025-09-07;Headset Cloud;Acessórios;CLI-023;Belo Horizonte;site;1;279,9;concluido;279,9
+PED-0447;2025-09-08;Luminária Smart;Casa Inteligente;CLI-034;São Paulo;loja física;1;189,9;cancelado;189,9
+PED-0307;2025-09-09;Suporte para Notebook;Utilidades;CLI-094;Brasília;marketplace;1;146,9;concluido;146,9
+PED-0108;2025-09-09;Suporte para Notebook;Utilidades;CLI-061;Brasília;loja física;1;125,91;cancelado;125,91
+PED-0323;2025-09-09;Luminária Smart;Casa Inteligente;CLI-071;Recife;loja física;1;199,4;concluido;199,4
+PED-0405;2025-09-09;Mesa Office;Móveis;CLI-019;Belo Horizonte;site;1;854,9;cancelado;854,9
+PED-0014;2025-09-10;Smart Speaker Mini;Casa Inteligente;CLI-007;São Paulo;marketplace;2;399,9;concluido;799,8
+PED-0521;2025-09-10;Teclado Mecânico Pro;Acessórios;CLI-092;Curitiba;site;1;332,4;concluido;332,4
+PED-0270;2025-09-10;Smart Speaker Mini;Casa Inteligente;CLI-018;Salvador;aplicativo;1;359,91;cancelado;359,91
+PED-0173;2025-09-12;Mouse Precision;Acessórios;CLI-023;São Paulo;loja física;2;151,91;concluido;303,82
+PED-0476;2025-09-12;Suporte para Notebook;Utilidades;CLI-034;Curitiba;loja física;1;125,91;cancelado;125,91
+PED-0105;2025-09-14;Notebook Pulse 14;Eletrônicos;CLI-057;São Paulo;site;4;3499,9;concluido;13999,6
+PED-0321;2025-09-14;Headset Cloud;Acessórios;CLI-045;São Paulo;site;1;251,91;concluido;251,91
+PED-0576;2025-09-14;Mouse Precision;Acessórios;CLI-057;Rio de Janeiro;marketplace;1;159,9;cancelado;159,9
+PED-0154;2025-09-15;Luminária Smart;Casa Inteligente;CLI-079;São Paulo;aplicativo;1;170,91;concluido;170,91
+PED-0233;2025-09-15;Mesa Office;Móveis;CLI-008;São Paulo;marketplace;1;854,9;cancelado;854,9
+PED-0312;2025-09-15;Mouse Precision;Acessórios;CLI-087;Curitiba;marketplace;1;143,91;concluido;143,91
+PED-0082;2025-09-17;Headset Cloud;Acessórios;CLI-002;Curitiba;loja física;1;279,9;concluido;279,9
+PED-0388;2025-09-17;Mesa Office;Móveis;CLI-092;Curitiba;loja física;2;809,91;concluido;1619,82
+PED-0546;2025-09-18;Smart Speaker Mini;Casa Inteligente;CLI-006;Brasília;marketplace;1;359,91;concluido;359,91
+PED-0179;2025-09-19;Smart Speaker Mini;Casa Inteligente;CLI-100;Brasília;aplicativo;2;379,9;concluido;759,8
+PED-0251;2025-09-21;Mochila Urban;Utilidades;CLI-120;Belo Horizonte;marketplace;1;262,4;concluido;262,4
+PED-0241;2025-09-21;Cadeira Ergo;Móveis;CLI-041;Rio de Janeiro;loja física;1;1199,9;concluido;1199,9
+PED-0214;2025-09-21;Notebook Pulse 14;Eletrônicos;CLI-105;Fortaleza;aplicativo;1;3324,9;concluido;3324,9
+PED-0463;2025-09-22;Luminária Smart;Casa Inteligente;CLI-106;São Paulo;marketplace;1;199,4;concluido;199,4
+PED-0023;2025-09-22;Luminária Smart;Casa Inteligente;CLI-032;Rio de Janeiro;site;1;199,4;concluido;199,4
+PED-0384;2025-09-23;Webcam Full HD;Acessórios;CLI-025;Recife;aplicativo;2;208,91;concluido;417,82
+PED-0107;2025-09-23;Luminária Smart;Casa Inteligente;CLI-118;Belo Horizonte;marketplace;5;189,9;concluido;949,5
+PED-0600;2025-09-23;Suporte para Notebook;Utilidades;CLI-005;Rio de Janeiro;marketplace;2;139,9;concluido;279,8
+PED-0497;2025-09-24;Suporte para Notebook;Utilidades;CLI-078;São Paulo;loja física;3;125,91;concluido;377,73
+PED-0345;2025-09-24;Webcam Full HD;Acessórios;CLI-061;São Paulo;loja física;2;219,9;concluido;439,8
+PED-0293;2025-09-24;Suporte para Notebook;Utilidades;CLI-039;Belo Horizonte;site;2;146,9;concluido;293,8
+PED-0499;2025-09-25;Notebook Pulse 14;Eletrônicos;CLI-046;Curitiba;aplicativo;1;3674,9;cancelado;3674,9
+PED-0456;2025-09-25;Mochila Urban;Utilidades;CLI-015;Curitiba;marketplace;1;262,4;concluido;262,4
+PED-0491;2025-09-26;Mochila Urban;Utilidades;CLI-114;São Paulo;aplicativo;5;249,9;concluido;1249,5
+PED-0231;2025-09-27;Luminária Smart;Casa Inteligente;CLI-053;São Paulo;marketplace;5;170,91;concluido;854,55
+PED-0209;2025-09-27;Headset Cloud;Acessórios;CLI-101;São Paulo;loja física;4;251,91;concluido;1007,64
+PED-0421;2025-09-27;Suporte para Notebook;Utilidades;CLI-103;São Paulo;loja física;3;139,9;concluido;419,7
+PED-0171;2025-09-27;Luminária Smart;Casa Inteligente;CLI-006;Rio de Janeiro;loja física;5;170,91;concluido;854,55
+PED-0279;2025-09-27;Headset Cloud;Acessórios;CLI-091;Brasília;site;4;251,91;concluido;1007,64
+PED-0287;2025-09-28;Mesa Office;Móveis;CLI-029;São Paulo;site;5;899,9;concluido;4499,5
+PED-0034;2025-09-29;Smart Speaker Mini;Casa Inteligente;CLI-066;São Paulo;marketplace;1;359,91;concluido;359,91
+PED-0167;2025-09-29;Headset Cloud;Acessórios;CLI-054;Salvador;aplicativo;1;279,9;concluido;279,9
+PED-0019;2025-09-29;Smart Speaker Mini;Casa Inteligente;CLI-077;Belo Horizonte;loja física;1;399,9;cancelado;399,9
+PED-0311;2025-09-30;Mouse Precision;Acessórios;CLI-002;São Paulo;aplicativo;2;159,9;concluido;319,8
+PED-0365;2025-09-30;Cadeira Ergo;Móveis;CLI-069;Rio de Janeiro;aplicativo;5;1199,9;concluido;5999,5
+PED-0425;2025-10-01;Notebook Pulse 14;Eletrônicos;CLI-118;São Paulo;marketplace;2;3499,9;concluido;6999,8
+PED-0371;2025-10-01;Headset Cloud;Acessórios;CLI-055;Rio de Janeiro;loja física;1;279,9;concluido;279,9
+PED-0073;2025-10-01;Mochila Urban;Utilidades;CLI-051;São Paulo;site;2;237,41;concluido;474,82
+PED-0197;2025-10-01;Webcam Full HD;Acessórios;CLI-104;Fortaleza;marketplace;1;230,9;concluido;230,9
+PED-0478;2025-10-01;Suporte para Notebook;Utilidades;CLI-061;Brasília;aplicativo;3;146,9;concluido;440,7
+PED-0141;2025-10-02;Notebook Pulse 14;Eletrônicos;CLI-048;Belo Horizonte;loja física;3;3499,9;concluido;10499,7
+PED-0052;2025-10-02;Suporte para Notebook;Utilidades;CLI-004;São Paulo;aplicativo;1;139,9;concluido;139,9
+PED-0389;2025-10-02;Suporte para Notebook;Utilidades;CLI-020;Belo Horizonte;site;1;146,9;concluido;146,9
+PED-0207;2025-10-02;Mochila Urban;Utilidades;CLI-066;Rio de Janeiro;marketplace;1;224,91;concluido;224,91
+PED-0013;2025-10-03;Smart Speaker Mini;Casa Inteligente;CLI-075;Curitiba;loja física;1;379,9;concluido;379,9
+PED-0055;2025-10-03;Smart Speaker Mini;Casa Inteligente;CLI-095;Rio de Janeiro;aplicativo;1;399,9;concluido;399,9
+PED-0076;2025-10-04;Mouse Precision;Acessórios;CLI-045;Rio de Janeiro;site;3;143,91;concluido;431,73
+PED-0151;2025-10-04;Teclado Mecânico Pro;Acessórios;CLI-023;São Paulo;site;1;349,9;concluido;349,9
+PED-0587;2025-10-04;Mochila Urban;Utilidades;CLI-115;Curitiba;loja física;1;224,91;concluido;224,91
+PED-0228;2025-10-05;Smart Speaker Mini;Casa Inteligente;CLI-039;Rio de Janeiro;marketplace;3;419,89;concluido;1259,67
+PED-0533;2025-10-05;Webcam Full HD;Acessórios;CLI-105;Salvador;site;2;230,9;concluido;461,8
+PED-0567;2025-10-06;Notebook Pulse 14;Eletrônicos;CLI-070;Fortaleza;marketplace;1;3324,9;cancelado;3324,9
+PED-0288;2025-10-06;Suporte para Notebook;Utilidades;CLI-049;Rio de Janeiro;marketplace;1;132,91;concluido;132,91
+PED-0040;2025-10-06;Luminária Smart;Casa Inteligente;CLI-079;São Paulo;aplicativo;4;170,91;concluido;683,64
+PED-0422;2025-10-06;Luminária Smart;Casa Inteligente;CLI-045;Belo Horizonte;loja física;1;170,91;concluido;170,91
+PED-0002;2025-10-07;Suporte para Notebook;Utilidades;CLI-055;São Paulo;site;1;132,91;concluido;132,91
+PED-0280;2025-10-08;Mouse Precision;Acessórios;CLI-026;São Paulo;marketplace;1;167,9;cancelado;167,9
+PED-0372;2025-10-08;Cadeira Ergo;Móveis;CLI-073;Fortaleza;aplicativo;4;1079,91;concluido;4319,64
+PED-0066;2025-10-08;Mesa Office;Móveis;CLI-021;Fortaleza;loja física;1;854,9;concluido;854,9
+PED-0420;2025-10-09;Mesa Office;Móveis;CLI-012;Belo Horizonte;loja física;1;854,9;concluido;854,9
+PED-0517;2025-10-09;Smart Speaker Mini;Casa Inteligente;CLI-012;Brasília;marketplace;2;399,9;concluido;799,8
+PED-0305;2025-10-11;Notebook Pulse 14;Eletrônicos;CLI-075;Curitiba;aplicativo;1;3499,9;cancelado;3499,9
+PED-0230;2025-10-11;Cadeira Ergo;Móveis;CLI-060;São Paulo;site;1;1199,9;concluido;1199,9
+PED-0087;2025-10-12;Notebook Pulse 14;Eletrônicos;CLI-025;São Paulo;marketplace;2;3499,9;concluido;6999,8
+PED-0512;2025-10-13;Teclado Mecânico Pro;Acessórios;CLI-079;São Paulo;site;2;332,4;cancelado;664,8
+PED-0300;2025-10-14;Suporte para Notebook;Utilidades;CLI-027;Belo Horizonte;aplicativo;5;125,91;concluido;629,55
+PED-0174;2025-10-14;Smart Speaker Mini;Casa Inteligente;CLI-104;Brasília;site;1;359,91;concluido;359,91
+PED-0191;2025-10-14;Notebook Pulse 14;Eletrônicos;CLI-102;Belo Horizonte;marketplace;2;3674,9;concluido;7349,8
+PED-0162;2025-10-15;Smart Speaker Mini;Casa Inteligente;CLI-016;Curitiba;aplicativo;4;399,9;concluido;1599,6
+PED-0149;2025-10-17;Teclado Mecânico Pro;Acessórios;CLI-107;Rio de Janeiro;marketplace;3;332,4;concluido;997,2
+PED-0570;2025-10-17;Mochila Urban;Utilidades;CLI-019;Fortaleza;aplicativo;1;249,9;concluido;249,9
+PED-0272;2025-10-18;Notebook Pulse 14;Eletrônicos;CLI-025;Rio de Janeiro;loja física;3;3674,9;concluido;11024,7
+PED-0320;2025-10-18;Webcam Full HD;Acessórios;CLI-050;Belo Horizonte;loja física;3;208,91;concluido;626,73
+PED-0427;2025-10-18;Cadeira Ergo;Móveis;CLI-073;Rio de Janeiro;loja física;2;1139,9;concluido;2279,8
+PED-0168;2025-10-18;Cadeira Ergo;Móveis;CLI-114;São Paulo;marketplace;1;1259,9;concluido;1259,9
+PED-0247;2025-10-19;Mouse Precision;Acessórios;CLI-047;Brasília;site;1;159,9;concluido;159,9
+PED-0508;2025-10-19;Luminária Smart;Casa Inteligente;CLI-024;Recife;aplicativo;2;180,41;concluido;360,82
+PED-0104;2025-10-19;Mochila Urban;Utilidades;CLI-057;São Paulo;loja física;2;249,9;cancelado;499,8
+PED-0484;2025-10-19;Mesa Office;Móveis;CLI-059;São Paulo;aplicativo;3;854,9;cancelado;2564,7
+PED-0366;2025-10-21;Notebook Pulse 14;Eletrônicos;CLI-110;São Paulo;marketplace;5;3499,9;concluido;17499,5
+PED-0501;2025-10-21;Headset Cloud;Acessórios;CLI-020;São Paulo;site;2;251,91;concluido;503,82
+PED-0292;2025-10-22;Webcam Full HD;Utilidades;CLI-077;Belo Horizonte;marketplace;1;208,91;concluido;208,91
+PED-0007;2025-10-23;Cadeira Ergo;Móveis;CLI-009;São Paulo;marketplace;3;1079,91;concluido;3239,73
+PED-0243;2025-10-23;Cadeira Ergo;Móveis;CLI-025;Rio de Janeiro;loja física;5;1199,9;concluido;5999,5
+PED-0033;2025-10-24;Mouse Precision;Acessórios;CLI-008;Belo Horizonte;site;1;159,9;concluido;159,9
+PED-0059;2025-10-24;Mesa Office;Móveis;CLI-042;Salvador;loja física;1;854,9;concluido;854,9
+PED-0254;2025-10-24;Suporte para Notebook;Utilidades;CLI-093;São Paulo;loja física;1;146,9;concluido;146,9
+PED-0370;2025-10-25;Cadeira Ergo;Móveis;CLI-100;São Paulo;loja física;2;1199,9;concluido;2399,8
+PED-0036;2025-10-26;Suporte para Notebook;Utilidades;CLI-041;Belo Horizonte;marketplace;2;139,9;concluido;279,8
+PED-0552;2025-10-27;Headset Cloud;Acessórios;CLI-109;São Paulo;aplicativo;4;251,91;concluido;1007,64
+PED-0592;2025-10-27;Suporte para Notebook;Utilidades;CLI-110;Curitiba;aplicativo;2;139,9;concluido;279,8
+PED-0145;2025-10-28;Mesa Office;Móveis;CLI-020;Curitiba;site;3;944,89;concluido;2834,67
+PED-0152;2025-10-29;Webcam Full HD;Acessórios;CLI-023;Belo Horizonte;site;1;219,9;concluido;219,9
+PED-0450;2025-10-29;Mesa Office;Móveis;CLI-008;Recife;loja física;5;899,9;concluido;4499,5
+PED-0343;2025-10-29;Suporte para Notebook;Utilidades;CLI-020;Brasília;site;1;139,9;concluido;139,9
+PED-0122;2025-10-30;Smart Speaker Mini;Casa Inteligente;CLI-013;Salvador;site;2;399,9;concluido;799,8
+PED-0080;2025-10-31;Headset Cloud;Acessórios;CLI-081;Rio de Janeiro;site;2;279,9;concluido;559,8
+PED-0252;2025-10-31;Notebook Pulse 14;Eletrônicos;CLI-107;Fortaleza;aplicativo;1;3149,91;concluido;3149,91
+PED-0195;2025-11-02;Teclado Mecânico Pro;Acessórios;CLI-021;Rio de Janeiro;marketplace;2;314,91;concluido;629,82
+PED-0423;2025-11-02;Cadeira Ergo;Móveis;CLI-115;Belo Horizonte;site;3;1199,9;concluido;3599,7
+PED-0081;2025-11-04;Suporte para Notebook;Utilidades;CLI-102;São Paulo;aplicativo;2;139,9;concluido;279,8
+PED-0218;2025-11-05;Mesa Office;Móveis;CLI-024;Brasília;aplicativo;1;899,9;cancelado;899,9
+PED-0003;2025-11-05;Smart Speaker Mini;Casa Inteligente;CLI-026;Curitiba;marketplace;1;399,9;concluido;399,9
+PED-0322;2025-11-06;Cadeira Ergo;Móveis;CLI-077;Recife;aplicativo;1;1199,9;concluido;1199,9
+PED-0223;2025-11-06;Mouse Precision;Acessórios;CLI-058;Brasília;aplicativo;1;143,91;concluido;143,91
+PED-0135;2025-11-07;Webcam Full HD;Acessórios;CLI-029;Rio de Janeiro;aplicativo;2;208,91;concluido;417,82
+PED-0226;2025-11-10;Webcam Full HD;Acessórios;CLI-118;Fortaleza;marketplace;1;197,91;concluido;197,91
+PED-0277;2025-11-11;Cadeira Ergo;Móveis;CLI-018;Fortaleza;marketplace;1;1259,9;concluido;1259,9
+PED-0429;2025-11-11;Cadeira Ergo;Móveis;CLI-017;Belo Horizonte;marketplace;4;1199,9;concluido;4799,6
+PED-0596;2025-11-11;Smart Speaker Mini;Casa Inteligente;CLI-091;São Paulo;marketplace;1;359,91;concluido;359,91
+PED-0332;2025-11-12;Mochila Urban;Utilidades;CLI-014;São Paulo;aplicativo;1;249,9;concluido;249,9
+PED-0459;2025-11-13;Teclado Mecânico Pro;Acessórios;CLI-089;Recife;site;1;349,9;concluido;349,9
+PED-0498;2025-11-13;Smart Speaker Mini;Casa Inteligente;CLI-015;São Paulo;loja física;1;379,9;concluido;379,9
+PED-0333;2025-11-14;Cadeira Ergo;Móveis;CLI-111;Belo Horizonte;loja física;1;1259,9;concluido;1259,9
+PED-0047;2025-11-14;Mesa Office;Móveis;CLI-119;Rio de Janeiro;marketplace;5;854,9;concluido;4274,5
+PED-0482;2025-11-14;Mochila Urban;Utilidades;CLI-114;Rio de Janeiro;site;3;249,9;concluido;749,7
+PED-0112;2025-11-15;Cadeira Ergo;Móveis;CLI-081;Salvador;site;1;1259,9;concluido;1259,9
+PED-0402;2025-11-15;Notebook Pulse 14;Eletrônicos;CLI-048;Fortaleza;marketplace;2;3674,9;concluido;7349,8
+PED-0124;2025-11-16;Cadeira Ergo;Móveis;CLI-084;São Paulo;aplicativo;3;1259,9;concluido;3779,7
+PED-0102;2025-11-17;Notebook Pulse 14;Eletrônicos;CLI-103;Rio de Janeiro;loja física;1;3324,9;concluido;3324,9
+PED-0294;2025-11-17;Teclado Mecânico Pro;Acessórios;CLI-072;Fortaleza;site;5;349,9;concluido;1749,5
+PED-0181;2025-11-18;Teclado Mecânico Pro;Acessórios;CLI-097;Salvador;aplicativo;3;349,9;concluido;1049,7
+PED-0043;2025-11-21;Headset Cloud;Acessórios;CLI-036;São Paulo;site;1;265,9;concluido;265,9
+PED-0446;2025-11-23;Teclado Mecânico Pro;Acessórios;CLI-011;Fortaleza;site;1;349,9;concluido;349,9
+PED-0407;2025-11-23;Teclado Mecânico Pro;Acessórios;CLI-010;São Paulo;loja física;2;332,4;concluido;664,8
+PED-0316;2025-11-23;Mouse Precision;Acessórios;CLI-022;São Paulo;loja física;3;159,9;concluido;479,7
+PED-0494;2025-11-24;Mesa Office;Móveis;CLI-069;São Paulo;site;2;809,91;concluido;1619,82
+PED-0238;2025-11-24;Mochila Urban;Utilidades;CLI-114;Brasília;aplicativo;1;249,9;concluido;249,9
+PED-0352;2025-11-24;Smart Speaker Mini;Casa Inteligente;CLI-050;Recife;site;1;399,9;concluido;399,9
+PED-0474;2025-11-24;Notebook Pulse 14;Eletrônicos;CLI-036;Belo Horizonte;aplicativo;1;3674,9;concluido;3674,9
+PED-0212;2025-11-26;Cadeira Ergo;Móveis;CLI-100;Salvador;loja física;2;1139,9;concluido;2279,8
+PED-0502;2025-11-26;Notebook Pulse 14;Eletrônicos;CLI-038;Belo Horizonte;loja física;1;3324,9;concluido;3324,9
+PED-0192;2025-11-27;Headset Cloud;Acessórios;CLI-066;Brasília;site;1;265,9;concluido;265,9
+PED-0184;2025-11-27;Headset Cloud;Acessórios;CLI-110;São Paulo;loja física;1;293,89;concluido;293,89
+PED-0534;2025-11-28;Webcam Full HD;Acessórios;CLI-031;Brasília;site;4;219,9;concluido;879,6
+PED-0473;2025-11-28;Smart Speaker Mini;Casa Inteligente;CLI-037;Brasília;site;1;399,9;concluido;399,9
+PED-0341;2025-11-28;Teclado Mecânico Pro;Acessórios;CLI-073;Recife;aplicativo;5;349,9;concluido;1749,5
+PED-0143;2025-11-29;Notebook Pulse 14;Eletrônicos;CLI-018;São Paulo;site;1;3499,9;concluido;3499,9
+PED-0315;2025-11-29;Suporte para Notebook;Utilidades;CLI-012;Recife;loja física;1;139,9;concluido;139,9
+PED-0266;2025-12-01;Mesa Office;Móveis;CLI-113;Fortaleza;loja física;2;899,9;cancelado;1799,8
+PED-0362;2025-12-01;Headset Cloud;Acessórios;CLI-039;São Paulo;loja física;1;251,91;concluido;251,91
+PED-0358;2025-12-01;Smart Speaker Mini;Casa Inteligente;CLI-088;Fortaleza;loja física;2;399,9;concluido;799,8
+PED-0211;2025-12-03;Webcam Full HD;Acessórios;CLI-099;Belo Horizonte;marketplace;1;230,9;concluido;230,9
+PED-0583;2025-12-04;Mochila Urban;Utilidades;CLI-022;Belo Horizonte;loja física;2;224,91;concluido;449,82
+PED-0392;2025-12-08;Notebook Pulse 14;Eletrônicos;CLI-095;Rio de Janeiro;site;1;3324,9;concluido;3324,9
+PED-0544;2025-12-09;Headset Cloud;Acessórios;CLI-031;Rio de Janeiro;site;2;279,9;concluido;559,8
+PED-0560;2025-12-10;Teclado Mecânico Pro;Acessórios;CLI-013;Brasília;site;4;349,9;concluido;1399,6
+PED-0221;2025-12-10;Headset Cloud;Acessórios;CLI-047;Rio de Janeiro;site;1;293,89;concluido;293,89
+PED-0559;2025-12-10;Notebook Pulse 14;Eletrônicos;CLI-013;Rio de Janeiro;loja física;5;3499,9;concluido;17499,5
+PED-0338;2025-12-11;Mesa Office;Móveis;CLI-082;Brasília;marketplace;1;854,9;concluido;854,9
+PED-0169;2025-12-12;Mouse Precision;Acessórios;CLI-057;Curitiba;loja física;2;159,9;concluido;319,8
+PED-0142;2025-12-12;Headset Cloud;Acessórios;CLI-004;Belo Horizonte;marketplace;2;279,9;concluido;559,8
+PED-0472;2025-12-13;Notebook Pulse 14;Eletrônicos;CLI-080;Recife;site;1;3499,9;concluido;3499,9
+PED-0555;2025-12-13;Notebook Pulse 14;Eletrônicos;CLI-102;Brasília;site;2;3674,9;cancelado;7349,8
+PED-0452;2025-12-13;Mochila Urban;Utilidades;CLI-019;São Paulo;loja física;1;237,41;cancelado;237,41
+PED-0368;2025-12-13;Webcam Full HD;Acessórios;CLI-019;Belo Horizonte;loja física;1;197,91;concluido;197,91
+PED-0380;2025-12-13;Suporte para Notebook;Utilidades;CLI-068;São Paulo;marketplace;1;132,91;concluido;132,91
+PED-0131;2025-12-13;Notebook Pulse 14;Eletrônicos;CLI-010;Salvador;aplicativo;5;3499,9;concluido;17499,5
+PED-0140;2025-12-13;Webcam Full HD;Acessórios;CLI-051;Brasília;site;3;197,91;concluido;593,73
+PED-0189;2025-12-14;Smart Speaker Mini;Casa Inteligente;CLI-033;São Paulo;aplicativo;1;379,9;concluido;379,9
+PED-0126;2025-12-17;Suporte para Notebook;Utilidades;CLI-030;São Paulo;loja física;5;125,91;cancelado;629,55
+PED-0535;2025-12-17;Mesa Office;Móveis;CLI-071;São Paulo;site;2;854,9;concluido;1709,8
+PED-0415;2025-12-18;Cadeira Ergo;Móveis;CLI-083;São Paulo;aplicativo;4;1079,91;concluido;4319,64
+PED-0553;2025-12-18;Notebook Pulse 14;Eletrônicos;CLI-012;Brasília;loja física;1;3149,91;concluido;3149,91
+PED-0495;2025-12-20;Mouse Precision;Acessórios;CLI-057;Recife;site;2;159,9;concluido;319,8
+PED-0489;2025-12-22;Webcam Full HD;Acessórios;CLI-040;São Paulo;site;1;230,9;concluido;230,9
+PED-0063;2025-12-23;Webcam Full HD;Acessórios;CLI-052;Rio de Janeiro;marketplace;2;197,91;concluido;395,82
+PED-0204;2025-12-23;Luminária Smart;Casa Inteligente;CLI-098;Fortaleza;loja física;2;170,91;concluido;341,82
+PED-0057;2025-12-23;Mesa Office;Móveis;CLI-017;Rio de Janeiro;loja física;2;899,9;concluido;1799,8
+PED-0158;2025-12-26;Headset Cloud;Acessórios;CLI-084;Rio de Janeiro;loja física;1;265,9;concluido;265,9
+PED-0260;2025-12-27;Notebook Pulse 14;Eletrônicos;CLI-091;Fortaleza;aplicativo;1;3674,9;concluido;3674,9
+PED-0510;2025-12-27;Mouse Precision;Acessórios;CLI-068;Rio de Janeiro;aplicativo;2;167,9;concluido;335,8
+PED-0350;2025-12-27;Mouse Precision;Acessórios;CLI-036;São Paulo;site;3;167,9;concluido;503,7
+PED-0442;2025-12-27;Luminária Smart;Casa Inteligente;CLI-084;Rio de Janeiro;loja física;1;170,91;concluido;170,91
+PED-0069;2025-12-28;Teclado Mecânico Pro;Acessórios;CLI-054;Curitiba;aplicativo;2;349,9;concluido;699,8
+PED-0477;2025-12-29;Mochila Urban;Utilidades;CLI-105;Rio de Janeiro;aplicativo;2;237,41;cancelado;474,82
+PED-0114;2025-12-30;Webcam Full HD;Acessórios;CLI-071;São Paulo;loja física;1;197,91;concluido;197,91
+PED-0234;2025-12-30;Cadeira Ergo;Móveis;CLI-067;Brasília;site;1;1259,9;concluido;1259,9
+PED-0157;2025-12-31;Smart Speaker Mini;Casa Inteligente;CLI-077;Brasília;loja física;2;399,9;concluido;799,8
+PED-0528;2025-12-31;Cadeira Ergo;Móveis;CLI-071;Rio de Janeiro;marketplace;1;1199,9;concluido;1199,9
+PED-0599;2025-12-31;Notebook Pulse 14;Eletrônicos;CLI-008;Rio de Janeiro;loja física;1;3324,9;cancelado;3324,9

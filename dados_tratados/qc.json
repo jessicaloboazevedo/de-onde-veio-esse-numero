@@ -1,0 +1,213 @@
+{
+ "linhas_lidas": 611,
+ "duplicadas_removidas": 8,
+ "em_quarentena": 30,
+ "aproveitadas": 573,
+ "taxa_aprovacao": 95.0,
+ "falhas": [
+  {
+   "regra": "VEN-01",
+   "descricao": "Data inválida ou vazia",
+   "gravidade": "critica",
+   "registro": "PED-0264"
+  },
+  {
+   "regra": "VEN-04",
+   "descricao": "Status desconhecido",
+   "gravidade": "critica",
+   "registro": "PED-0466"
+  },
+  {
+   "regra": "VEN-06",
+   "descricao": "Mesmo número de pedido com conteúdo diferente",
+   "gravidade": "critica",
+   "registro": "PED-0016"
+  },
+  {
+   "regra": "VEN-05",
+   "descricao": "Preço mais de 3 vezes acima do normal para o produto (provável erro de vírgula)",
+   "gravidade": "critica",
+   "registro": "PED-0573"
+  },
+  {
+   "regra": "VEN-01",
+   "descricao": "Data inválida ou vazia",
+   "gravidade": "critica",
+   "registro": "PED-0551"
+  },
+  {
+   "regra": "VEN-03",
+   "descricao": "Preço zerado, negativo ou que não é número",
+   "gravidade": "critica",
+   "registro": "PED-0589"
+  },
+  {
+   "regra": "VEN-06",
+   "descricao": "Mesmo número de pedido com conteúdo diferente",
+   "gravidade": "critica",
+   "registro": "PED-0016"
+  },
+  {
+   "regra": "VEN-07",
+   "descricao": "Produto em categoria diferente da habitual",
+   "gravidade": "media",
+   "registro": "PED-0071"
+  },
+  {
+   "regra": "VEN-07",
+   "descricao": "Produto em categoria diferente da habitual",
+   "gravidade": "media",
+   "registro": "PED-0093"
+  },
+  {
+   "regra": "VEN-07",
+   "descricao": "Produto em categoria diferente da habitual",
+   "gravidade": "media",
+   "registro": "PED-0292"
+  },
+  {
+   "regra": "VEN-06",
+   "descricao": "Mesmo número de pedido com conteúdo diferente",
+   "gravidade": "critica",
+   "registro": "PED-0206"
+  },
+  {
+   "regra": "VEN-05",
+   "descricao": "Preço mais de 3 vezes acima do normal para o produto (provável erro de vírgula)",
+   "gravidade": "critica",
+   "registro": "PED-0357"
+  },
+  {
+   "regra": "VEN-01",
+   "descricao": "Data inválida ou vazia",
+   "gravidade": "critica",
+   "registro": "PED-0302"
+  },
+  {
+   "regra": "VEN-01",
+   "descricao": "Data inválida ou vazia",
+   "gravidade": "critica",
+   "registro": "PED-0526"
+  },
+  {
+   "regra": "VEN-01",
+   "descricao": "Data inválida ou vazia",
+   "gravidade": "critica",
+   "registro": "PED-0349"
+  },
+  {
+   "regra": "VEN-05",
+   "descricao": "Preço mais de 3 vezes acima do normal para o produto (provável erro de vírgula)",
+   "gravidade": "critica",
+   "registro": "PED-0284"
+  },
+  {
+   "regra": "VEN-04",
+   "descricao": "Status desconhecido",
+   "gravidade": "critica",
+   "registro": "PED-0232"
+  },
+  {
+   "regra": "VEN-03",
+   "descricao": "Preço zerado, negativo ou que não é número",
+   "gravidade": "critica",
+   "registro": "PED-0268"
+  },
+  {
+   "regra": "VEN-06",
+   "descricao": "Mesmo número de pedido com conteúdo diferente",
+   "gravidade": "critica",
+   "registro": "PED-0206"
+  },
+  {
+   "regra": "VEN-04",
+   "descricao": "Status desconhecido",
+   "gravidade": "critica",
+   "registro": "PED-0200"
+  },
+  {
+   "regra": "VEN-04",
+   "descricao": "Status desconhecido",
+   "gravidade": "critica",
+   "registro": "PED-0414"
+  },
+  {
+   "regra": "VEN-05",
+   "descricao": "Preço mais de 3 vezes acima do normal para o produto (provável erro de vírgula)",
+   "gravidade": "critica",
+   "registro": "PED-0597"
+  },
+  {
+   "regra": "VEN-03",
+   "descricao": "Preço zerado, negativo ou que não é número",
+   "gravidade": "critica",
+   "registro": "PED-0180"
+  },
+  {
+   "regra": "VEN-02",
+   "descricao": "Quantidade zerada, negativa ou que não é número",
+   "gravidade": "critica",
+   "registro": "PED-0516"
+  },
+  {
+   "regra": "VEN-02",
+   "descricao": "Quantidade zerada, negativa ou que não é número",
+   "gravidade": "critica",
+   "registro": "PED-0519"
+  },
+  {
+   "regra": "VEN-07",
+   "descricao": "Produto em categoria diferente da habitual",
+   "gravidade": "media",
+   "registro": "PED-0563"
+  },
+  {
+   "regra": "VEN-03",
+   "descricao": "Preço zerado, negativo ou que não é número",
+   "gravidade": "critica",
+   "registro": "PED-0005"
+  },
+  {
+   "regra": "VEN-06",
+   "descricao": "Mesmo número de pedido com conteúdo diferente",
+   "gravidade": "critica",
+   "registro": "PED-0531"
+  },
+  {
+   "regra": "VEN-02",
+   "descricao": "Quantidade zerada, negativa ou que não é número",
+   "gravidade": "critica",
+   "registro": "PED-0075"
+  },
+  {
+   "regra": "VEN-02",
+   "descricao": "Quantidade zerada, negativa ou que não é número",
+   "gravidade": "critica",
+   "registro": "PED-0417"
+  },
+  {
+   "regra": "VEN-06",
+   "descricao": "Mesmo número de pedido com conteúdo diferente",
+   "gravidade": "critica",
+   "registro": "PED-0531"
+  },
+  {
+   "regra": "VEN-05",
+   "descricao": "Preço mais de 3 vezes acima do normal para o produto (provável erro de vírgula)",
+   "gravidade": "critica",
+   "registro": "PED-0356"
+  },
+  {
+   "regra": "VEN-02",
+   "descricao": "Quantidade zerada, negativa ou que não é número",
+   "gravidade": "critica",
+   "registro": "PED-0110"
+  },
+  {
+   "regra": "VEN-01",
+   "descricao": "Data inválida ou vazia",
+   "gravidade": "critica",
+   "registro": "PED-0120"
+  }
+ ]
+}

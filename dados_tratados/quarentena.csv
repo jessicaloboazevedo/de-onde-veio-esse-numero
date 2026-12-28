@@ -1,0 +1,31 @@
+pedido_id;data;produto;categoria;cliente_id;cidade;canal;quantidade;preco_unitario;status;motivo
+PED-0264;;Mochila Urban;Utilidades;CLI-086;Rio de Janeiro;marketplace;1;249.90;concluido;VEN-01 Data inválida ou vazia
+PED-0466;2025-07-23;Smart Speaker Mini;Casa Inteligente;CLI-016;São Paulo;marketplace;1;419.89;em analise;VEN-04 Status desconhecido
+PED-0016;2025-02-28;Suporte para Notebook;Utilidades;CLI-069;Belo Horizonte;aplicativo;4;139.90;concluido;VEN-06 Mesmo número de pedido com conteúdo diferente
+PED-0573;2025-12-27;Headset Cloud;Acessórios;CLI-082;Belo Horizonte;aplicativo;2;29389.00;cancelado;VEN-05 Preço mais de 3 vezes acima do normal para o produto (provável erro de vírgula)
+PED-0551;2025-13-40;Mesa Office;Móveis;CLI-087;São Paulo;site;2;944.89;concluido;VEN-01 Data inválida ou vazia
+PED-0589;2025-08-06;Headset Cloud;Acessórios;CLI-062;Rio de Janeiro;site;1;-199.90;concluido;VEN-03 Preço zerado, negativo ou que não é número
+PED-0016;2025-02-28;Suporte para Notebook;Utilidades;CLI-069;Belo Horizonte;aplicativo;1;139.90;concluido;VEN-06 Mesmo número de pedido com conteúdo diferente
+PED-0206;2025-03-04;Notebook Pulse 14;Eletrônicos;CLI-054;Salvador;site;1;3499.90;concluido;VEN-06 Mesmo número de pedido com conteúdo diferente
+PED-0357;2025-07-03;Mouse Precision;Acessórios;CLI-063;São Paulo;marketplace;3;16790.00;cancelado;VEN-05 Preço mais de 3 vezes acima do normal para o produto (provável erro de vírgula)
+PED-0302;2025-13-40;Mesa Office;Móveis;CLI-100;Brasília;loja física;1;899.90;concluido;VEN-01 Data inválida ou vazia
+PED-0526;2025-13-40;Mochila Urban;Utilidades;CLI-050;Curitiba;marketplace;1;249.90;concluido;VEN-01 Data inválida ou vazia
+PED-0349;;Mesa Office;Móveis;CLI-114;Rio de Janeiro;loja física;2;899.90;concluido;VEN-01 Data inválida ou vazia
+PED-0284;2025-10-05;Headset Cloud;Acessórios;CLI-120;São Paulo;loja física;1;27990.00;cancelado;VEN-05 Preço mais de 3 vezes acima do normal para o produto (provável erro de vírgula)
+PED-0232;2025-08-27;Luminária Smart;Casa Inteligente;CLI-045;São Paulo;marketplace;3;180.41;em analise;VEN-04 Status desconhecido
+PED-0268;2025-08-02;Teclado Mecânico Pro;Acessórios;CLI-023;São Paulo;loja física;3;grátis;cancelado;VEN-03 Preço zerado, negativo ou que não é número
+PED-0206;2025-03-04;Notebook Pulse 14;Eletrônicos;CLI-054;Salvador;site;4;3499.90;concluido;VEN-06 Mesmo número de pedido com conteúdo diferente
+PED-0200;2025-03-05;Smart Speaker Mini;Casa Inteligente;CLI-098;Rio de Janeiro;aplicativo;1;419.89;em analise;VEN-04 Status desconhecido
+PED-0414;2025-03-04;Teclado Mecânico Pro;Acessórios;CLI-107;Rio de Janeiro;marketplace;1;349.90;em analise;VEN-04 Status desconhecido
+PED-0597;2025-03-16;Headset Cloud;Acessórios;CLI-077;Curitiba;site;1;26590.00;concluido;VEN-05 Preço mais de 3 vezes acima do normal para o produto (provável erro de vírgula)
+PED-0180;2025-02-22;Webcam Full HD;Acessórios;CLI-026;Rio de Janeiro;marketplace;3;-199.90;concluido;VEN-03 Preço zerado, negativo ou que não é número
+PED-0516;2025-03-02;Cadeira Ergo;Móveis;CLI-096;São Paulo;site;-2;1079.91;cancelado;VEN-02 Quantidade zerada, negativa ou que não é número
+PED-0519;2025-08-31;Mochila Urban;Utilidades;CLI-047;Salvador;site;-2;237.41;concluido;VEN-02 Quantidade zerada, negativa ou que não é número
+PED-0005;2025-02-17;Headset Cloud;Acessórios;CLI-046;Brasília;aplicativo;3;0;concluido;VEN-03 Preço zerado, negativo ou que não é número
+PED-0531;2025-09-25;Mouse Precision;Acessórios;CLI-049;São Paulo;site;5;151.91;concluido;VEN-06 Mesmo número de pedido com conteúdo diferente
+PED-0075;2025-05-23;Mesa Office;Móveis;CLI-107;Curitiba;aplicativo;0;899.90;concluido;VEN-02 Quantidade zerada, negativa ou que não é número
+PED-0417;2025-01-22;Headset Cloud;Acessórios;CLI-007;Rio de Janeiro;loja física;dois;279.90;cancelado;VEN-02 Quantidade zerada, negativa ou que não é número
+PED-0531;2025-09-25;Mouse Precision;Acessórios;CLI-049;São Paulo;site;2;151.91;concluido;VEN-06 Mesmo número de pedido com conteúdo diferente
+PED-0356;2025-03-27;Smart Speaker Mini;Casa Inteligente;CLI-018;Rio de Janeiro;aplicativo;3;41989.00;concluido;VEN-05 Preço mais de 3 vezes acima do normal para o produto (provável erro de vírgula)
+PED-0110;2025-08-21;Mouse Precision;Acessórios;CLI-033;Belo Horizonte;site;-2;159.90;concluido;VEN-02 Quantidade zerada, negativa ou que não é número
+PED-0120;;Webcam Full HD;Acessórios;CLI-110;Curitiba;site;1;219.90;concluido;VEN-01 Data inválida ou vazia
